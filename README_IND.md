@@ -5,7 +5,7 @@ Van ruwe CSV-bestanden tot een Power BI-dashboard, gebouwd in Databricks met Pyt
 
 ![Dashboard: overzicht](images/Dashboard_overzicht.png)
 
-![Dashboard: beslissingen](images/Dashboard_beslissingen.png)
+![Dashboard: beslissingen](images/Dashboard_Beslissingen.png)
 
 ## Belangrijkste bevindingen
 
