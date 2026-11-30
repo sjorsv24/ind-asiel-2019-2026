@@ -3,7 +3,9 @@
 Analyse van open data van de IND: hoe ontwikkelen de asielaanvragen zich, en wie krijgt een inwilliging?
 Van ruwe CSV-bestanden tot een Power BI-dashboard, gebouwd in Databricks met Python en SQL.
 
-![Dashboard](images/dashboard.png)
+![Dashboard: overzicht](images/dashboard_overzicht.png)
+
+![Dashboard: beslissingen](images/dashboard_beslissingen.png)
 
 ## Belangrijkste bevindingen
 
